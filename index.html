@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Darshan Patoliya | Flutter and Android Developer in Ahmedabad, India</title>
+<meta name="description" content="Flutter and Android developer with 5 years of experience. Creator of CineCam, a manual cinema camera for Android. Worked on Tanishq, talabat and ABC Talkies.">
+<link rel="canonical" href="https://darshanpatoliya.web.app/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Darshan Patoliya, Flutter and Android Developer">
+<meta property="og:description" content="Creator of CineCam, a manual cinema camera for Android. Worked on Tanishq, talabat and ABC Talkies.">
+<meta property="og:url" content="https://darshanpatoliya.web.app/">
+<meta property="og:image" content="https://darshanpatoliya.web.app/img/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#090c15">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="/fonts/archivo-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/img/portrait-dots.webp" as="image">
+<link rel="stylesheet" href="/style.css">
+<script>document.documentElement.classList.add("js")</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Person","name":"Darshan Patoliya","jobTitle":"Flutter and Android Developer","url":"https://darshanpatoliya.web.app/","address":{"@type":"PostalAddress","addressLocality":"Ahmedabad","addressRegion":"Gujarat","addressCountry":"IN"},"worksFor":{"@type":"Organization","name":"LogicRays Technologies Pvt Ltd"},"sameAs":["https://github.com/patoliya-darshan","https://www.linkedin.com/in/darshan-patoliya-a7573023a/","https://play.google.com/store/apps/dev?id=6184372411807260853"]}
+</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top">
+  <a class="name" href="#main">Darshan Patoliya</a>
+  <nav aria-label="Main"><a href="#apps">Apps</a><a href="#work">Work</a><a href="#experience">Experience</a><a href="#contact">Contact</a></nav>
+</header>
+
+<main id="main">
+<section class="hero" id="hero">
+  <canvas id="dots" aria-hidden="true"></canvas>
+  <img class="still" src="/img/portrait-dots.webp" width="500" height="560" alt="Portrait of Darshan Patoliya">
+  <div class="intro">
+    <h1>Darshan Patoliya</h1>
+    <p>I’m a Flutter and Android developer in Ahmedabad. I’ve worked on Tanishq and talabat, and I have five apps of my own on Google Play.</p>
+    <div class="actions"><a class="btn" href="#apps">See my apps</a><a class="btn line" href="/Darshan-Patoliya-CV.pdf" target="_blank" rel="noopener">Open CV</a></div>
+  </div>
+  <div class="shapes" id="shapes" role="group" aria-label="Choose what the light points draw"><button type="button" data-shape="0" aria-pressed="true" title="Darshan"><img src="/img/darshan.webp" width="40" height="40" alt="Show my portrait"></button><button type="button" data-shape="1" aria-pressed="false" title="CineCam"><img src="/img/cinecam-icon.webp" width="40" height="40" alt="Show CineCam"></button><button type="button" data-shape="2" aria-pressed="false" title="PhoneLab"><img src="/img/phonelab-icon.webp" width="40" height="40" alt="Show PhoneLab"></button><button type="button" data-shape="3" aria-pressed="false" title="Hisab"><img src="/img/hisab-icon.webp" width="40" height="40" alt="Show Hisab"></button><button type="button" data-shape="4" aria-pressed="false" title="SkyStack"><img src="/img/skystack-icon.webp" width="40" height="40" alt="Show SkyStack"></button><button type="button" data-shape="5" aria-pressed="false" title="Kisan Mate"><img src="/img/kisanmate-icon.webp" width="40" height="40" alt="Show Kisan Mate"></button><button type="button" class="pause" id="pause" aria-label="Pause animation"><i></i></button></div>
+</section>
+
+<section id="apps" aria-labelledby="appsTitle">
+  <div class="title"><h2 class="kin" id="appsTitle">Five apps, all mine</h2><p>I designed, built and published each one.</p></div>
+  <div class="show" id="show"><div class="stage" id="stage">
+    <article class="app cinecam" id="cinecam">
+      <div class="copy">
+      <img class="icon" src="/img/cinecam-icon.webp" width="64" height="64" alt="">
+      <h3>CineCam</h3>
+      <p>A manual cinema camera for Android. Set focus, shutter, ISO and white balance by hand, then grade with 27 tone curves.</p>
+      <ul><li>5,000+ installs</li><li>13 languages</li></ul>
+      <p class="tech">Kotlin, Compose, Camera2, MediaCodec</p>
+      <div class="dial-box">
+        <p><label id="wbLabel">White balance</label> <output id="wbOut">5600 K</output></p>
+        <div class="dial" id="dial" role="slider" tabindex="0" aria-labelledby="wbLabel" aria-valuemin="2500" aria-valuemax="9500" aria-valuenow="5600" aria-valuetext="5600 kelvin"><i></i></div>
+        <small>Drag the dial. The phone’s picture changes with it.</small>
+      </div>
+      <a class="btn" href="https://play.google.com/store/apps/details?id=com.cinecam.app" target="_blank" rel="noopener">View CineCam on Google Play</a>
+      </div>
+      <div class="rig"><div class="phone"><div class="screen"><div class="scene"><img src="/img/cinecam-scene.webp" width="400" height="712" alt=""><i id="tint"></i></div><img src="/img/screen-cinecam.webp" width="560" height="1212" alt="CineCam recording Darshan, with manual controls below the picture" ><b class="hud-wb" id="hudWb" aria-hidden="true">5600K</b></div></div></div>
+    </article>
+    <article class="app phonelab" id="phonelab">
+      <div class="copy">
+      <img class="icon" src="/img/phonelab-icon.webp" width="64" height="64" alt="">
+      <h3>PhoneLab</h3>
+      <p>Runs 75 checks on a phone’s screen, sound, sensors and battery, then gives it a score out of 100. Handy before you buy a used one.</p>
+      <ul><li>75 tests</li><li>Works offline</li></ul>
+      <p class="tech">Kotlin, Compose, CameraX, Room</p>
+      <a class="btn" href="https://play.google.com/store/apps/details?id=com.phonelab.app" target="_blank" rel="noopener">View PhoneLab on Google Play</a>
+      </div>
+      <div class="rig"><div class="phone"><div class="screen"><img src="/img/screen-phonelab.webp" width="560" height="1212" alt="PhoneLab results screen showing a score of 97 out of 100" ></div></div></div>
+    </article>
+    <article class="app hisab" id="hisab">
+      <div class="copy">
+      <img class="icon" src="/img/hisab-icon.webp" width="64" height="64" alt="">
+      <h3>Hisab</h3>
+      <p>GST billing for small shops. Make an invoice, see who still owes you, and keep working when the internet drops.</p>
+      <ul><li>Works offline</li><li>13 languages</li></ul>
+      <p class="tech">Flutter, Riverpod, Drift, Firebase</p>
+      <a class="btn" href="https://play.google.com/store/apps/details?id=com.hisabgst.app" target="_blank" rel="noopener">View Hisab on Google Play</a>
+      </div>
+      <div class="rig"><div class="phone"><div class="screen"><img src="/img/screen-hisab.webp" width="560" height="1212" alt="Hisab dashboard with revenue, payments and expenses" loading=lazy></div></div></div>
+    </article>
+    <article class="app skystack" id="skystack">
+      <div class="copy">
+      <img class="icon" src="/img/skystack-icon.webp" width="64" height="64" alt="">
+      <h3>SkyStack</h3>
+      <p>A one-tap stacking game. Drop each block on the last, keep the tower straight, and climb past the treetops to the skyline.</p>
+      <ul><li>Missions and levels</li><li>Play Games leaderboards</li></ul>
+      <p class="tech">Flutter, Flame, Riverpod</p>
+      <a class="btn" href="https://play.google.com/store/apps/details?id=com.skystack.game" target="_blank" rel="noopener">View SkyStack on Google Play</a>
+      </div>
+      <div class="rig"><div class="phone"><div class="screen"><img src="/img/screen-skystack.webp" width="560" height="1212" alt="SkyStack game with a tower of pastel blocks at night" loading=lazy></div></div></div>
+    </article>
+    <article class="app kisanmate" id="kisanmate">
+      <div class="copy">
+      <img class="icon" src="/img/kisanmate-icon.webp" width="64" height="64" alt="">
+      <h3>Kisan Mate</h3>
+      <p>A daily helper for farmers in Gujarat, in Gujarati. Market prices, local weather, government schemes and crop disease checks from a photo.</p>
+      <ul><li>1,000+ installs</li><li>In Gujarati</li></ul>
+      <p class="tech">Flutter, GetX, Firebase</p>
+      <a class="btn" href="https://play.google.com/store/apps/details?id=com.kisanmate.app" target="_blank" rel="noopener">View Kisan Mate on Google Play</a>
+      </div>
+      <div class="rig"><div class="phone"><div class="screen"><img src="/img/screen-kisanmate.webp" width="560" height="1212" alt="Kisan Mate market price screen in Gujarati" loading=lazy></div></div></div>
+    </article>
+    <div class="picker" id="picker" role="group" aria-label="Go to an app"><button type="button" data-app="0"><img src="/img/cinecam-icon.webp" width="36" height="36" alt="CineCam"></button><button type="button" data-app="1"><img src="/img/phonelab-icon.webp" width="36" height="36" alt="PhoneLab"></button><button type="button" data-app="2"><img src="/img/hisab-icon.webp" width="36" height="36" alt="Hisab"></button><button type="button" data-app="3"><img src="/img/skystack-icon.webp" width="36" height="36" alt="SkyStack"></button><button type="button" data-app="4"><img src="/img/kisanmate-icon.webp" width="36" height="36" alt="Kisan Mate"></button></div>
+  </div></div>
+</section>
+<section id="work" aria-labelledby="workTitle">
+  <h2 class="kin" id="workTitle">Built with teams</h2>
+  <ul class="rows">
+    <li class="row tanishq open">
+      <h3><button type="button" aria-expanded="true" aria-controls="r-tanishq"><img src="/img/tanishq-icon.webp" width="72" height="72" alt="" loading="lazy"><span>Tanishq</span><small><b>5M+</b> installs</small></button></h3>
+      <div class="fold" id="r-tanishq"><div><p>Jewellery shopping by Titan, a Tata company. I built Digi Gold with PAN verification, live prices from MCX gold rates, and Dream List for occasions such as Diwali and weddings.</p><p class="tech">Flutter, in a mobile team of 8+, at LogicRays</p><a class="btn" href="https://play.google.com/store/apps/details?id=com.titancompany.tanishqapp" target="_blank" rel="noopener">View Tanishq on Google Play</a></div></div>
+    </li>
+    <li class="row talabat">
+      <h3><button type="button" aria-expanded="false" aria-controls="r-talabat"><img src="/img/talabat-icon.webp" width="72" height="72" alt="" loading="lazy"><span>talabat</span><small><b>50M+</b> installs</small></button></h3>
+      <div class="fold" id="r-talabat"><div><p>Food and grocery delivery in eight countries. I worked on restaurant listings and menus, cart and payment, and grocery shopping.</p><p class="tech">Flutter and native Android, at WanBuffer</p><a class="btn" href="https://play.google.com/store/apps/details?id=com.talabat" target="_blank" rel="noopener">View talabat on Google Play</a></div></div>
+    </li>
+    <li class="row abctalkies">
+      <h3><button type="button" aria-expanded="false" aria-controls="r-abctalkies"><img src="/img/abctalkies-icon.webp" width="72" height="72" alt="" loading="lazy"><span>ABC Talkies</span><small><b>50K+</b> installs</small></button></h3>
+      <div class="fold" id="r-abctalkies"><div><p>An independent cinema where viewers pay per film. I built most of the app, including the video player and the ticket purchase.</p><p class="tech">Flutter, at WanBuffer</p><a class="btn" href="https://play.google.com/store/apps/details?id=abctalkies.boxoffice.android" target="_blank" rel="noopener">View ABC Talkies on Google Play</a></div></div>
+    </li>
+    <li class="row nextqore">
+      <h3><button type="button" aria-expanded="false" aria-controls="r-nextqore"><img src="/img/nextqore-icon.webp" width="72" height="72" alt="" loading="lazy"><span>Nextqore</span><small>Enterprise IoT</small></button></h3>
+      <div class="fold" id="r-nextqore"><div><p>Connects on-site sensors to an AI data platform, with live alerts, reports and dashboards.</p><p class="tech">Flutter with native Android modules, at LogicRays</p><a class="btn" href="https://play.google.com/store/apps/details?id=com.nextqore" target="_blank" rel="noopener">View Nextqore on Google Play</a></div></div>
+    </li>
+  </ul>
+  <p class="more">Earlier releases: <a href="https://play.google.com/store/apps/details?id=com.omahat.net" target="_blank" rel="noopener">Omahat</a> (mother and child shopping), <a href="https://play.google.com/store/apps/details?id=com.heyome.app" target="_blank" rel="noopener">Heyome</a> (chat and video calls), Slow App (wellness streaming) and Pharmasaify (medicine orders). More than 15 apps in all.</p>
+</section>
+
+<section id="experience" aria-labelledby="expTitle">
+  <h2 class="kin" id="expTitle">Five years in</h2>
+  <div class="time">
+    <p class="year" id="year" aria-hidden="true">2021</p>
+    <ol class="jobs" id="jobs"><li data-from="2021.92" data-to="2022.9"><p class="when">December 2021 to November 2022</p><h3>Android Developer</h3><p class="where">Influx Technologies, Surat</p><p>Built native Android apps in Java and Kotlin.</p></li><li data-from="2022.95" data-to="2024.95"><p class="when">December 2022 to December 2024</p><h3>Flutter and Android Developer</h3><p class="where">WanBuffer Services, Ahmedabad</p><p>Built client apps in Flutter and native Android, modernised older apps and mentored junior developers. Named <a href="https://www.linkedin.com/posts/wanbuffer_wanbufferservices-employeeofthequarter-teamwanbuffer-activity-7257338233255051264-8Lay" target="_blank" rel="noopener">Employee of the Quarter</a>.</p></li><li data-from="2025" data-to="now"><p class="when">January 2025 to now</p><h3>Flutter Developer</h3><p class="where">LogicRays Technologies, Ahmedabad</p><p>I lead project development, make architecture decisions, work directly with clients and manage store releases.</p></li></ol>
+  </div>
+  <div class="study">
+    <div><h3>M.Sc. IT</h3><p>BAOU, Ahmedabad, 2023 to 2025</p></div>
+    <div><h3>Certificates</h3><p>Udemy: <a href="https://www.udemy.com/certificate/UC-5172b9d0-6c9e-403c-ab52-515cf88c97fc/" target="_blank" rel="noopener">Android 12 and Kotlin</a>, <a href="https://www.udemy.com/certificate/UC-544319e1-357f-4ac5-a52b-7cb52e6dbabb/" target="_blank" rel="noopener">Flutter and Dart</a></p></div>
+  </div>
+</section>
+
+<section id="skills" aria-labelledby="skTitle">
+  <h2 class="kin" id="skTitle">What runs where</h2>
+  <div class="match">
+    <div class="chips" id="chips"><p class="hint">Pick a skill to see the apps that use it.</p><div><h3>Flutter</h3><p><button type="button" data-in="hisab skystack kisanmate tanishq talabat abctalkies nextqore" aria-pressed="true">Flutter</button><button type="button" data-in="hisab skystack" aria-pressed="false">Riverpod</button><button type="button" data-in="kisanmate" aria-pressed="false">GetX</button><button type="button" data-in="skystack" aria-pressed="false">Flame</button><button type="button" data-in="hisab" aria-pressed="false">Drift</button><button type="button" data-in="talabat nextqore" aria-pressed="false">Native modules</button></p></div><div><h3>Android</h3><p><button type="button" data-in="cinecam phonelab" aria-pressed="false">Kotlin</button><button type="button" data-in="cinecam phonelab" aria-pressed="false">Jetpack Compose</button><button type="button" data-in="cinecam phonelab" aria-pressed="false">Coroutines</button><button type="button" data-in="cinecam phonelab" aria-pressed="false">Room</button><button type="button" data-in="cinecam phonelab" aria-pressed="false">Hilt</button><button type="button" data-in="cinecam" aria-pressed="false">Camera2</button><button type="button" data-in="phonelab" aria-pressed="false">CameraX</button><button type="button" data-in="cinecam" aria-pressed="false">MediaCodec</button></p></div><div><h3>Services</h3><p><button type="button" data-in="cinecam phonelab hisab skystack kisanmate" aria-pressed="false">Firebase</button><button type="button" data-in="cinecam phonelab skystack kisanmate" aria-pressed="false">Crashlytics</button><button type="button" data-in="talabat abctalkies" aria-pressed="false">Payment flows</button><button type="button" data-in="skystack" aria-pressed="false">Play Games</button><button type="button" data-in="tanishq" aria-pressed="false">AWS WAF</button><button type="button" data-in="cinecam skystack" aria-pressed="false">GitHub Actions</button></p></div></div>
+    <div class="where-used"><ul class="grid" id="grid"><li data-k="cinecam"><img src="/img/cinecam-icon.webp" width="120" height="120" alt="" loading="lazy"><span>CineCam</span></li><li data-k="phonelab"><img src="/img/phonelab-icon.webp" width="120" height="120" alt="" loading="lazy"><span>PhoneLab</span></li><li data-k="hisab"><img src="/img/hisab-icon.webp" width="120" height="120" alt="" loading="lazy"><span>Hisab</span></li><li data-k="skystack"><img src="/img/skystack-icon.webp" width="120" height="120" alt="" loading="lazy"><span>SkyStack</span></li><li data-k="kisanmate"><img src="/img/kisanmate-icon.webp" width="120" height="120" alt="" loading="lazy"><span>Kisan Mate</span></li><li data-k="tanishq"><img src="/img/tanishq-icon.webp" width="120" height="120" alt="" loading="lazy"><span>Tanishq</span></li><li data-k="talabat"><img src="/img/talabat-icon.webp" width="120" height="120" alt="" loading="lazy"><span>talabat</span></li><li data-k="abctalkies"><img src="/img/abctalkies-icon.webp" width="120" height="120" alt="" loading="lazy"><span>ABC Talkies</span></li><li data-k="nextqore"><img src="/img/nextqore-icon.webp" width="120" height="120" alt="" loading="lazy"><span>Nextqore</span></li></ul><p id="used" role="status"></p></div>
+  </div>
+  <p class="more">I also work with Java, Bloc, ExoPlayer, Supabase, REST APIs, Auth0, Pusher, Stripe, Razorpay, Tap Payments, Jenkins, GitLab CI, unit and widget tests, and App Store releases.</p>
+</section>
+
+<section id="contact" aria-labelledby="ctTitle">
+  <div class="say">
+    <h2 id="ctTitle">Have an app to build, or a role to fill?</h2>
+    <p class="mail"><a href="mailto:drpatoliyaa@gmail.com">drpatoliyaa@gmail.com</a></p>
+    <div class="actions"><a class="btn" href="mailto:drpatoliyaa@gmail.com">Email me</a><button class="btn line" type="button" id="copy">Copy address</button></div>
+    <p class="links"><a href="https://www.linkedin.com/in/darshan-patoliya-a7573023a/" target="_blank" rel="noopener">LinkedIn</a><a href="https://github.com/patoliya-darshan" target="_blank" rel="noopener">GitHub</a><a href="https://play.google.com/store/apps/dev?id=6184372411807260853" target="_blank" rel="noopener">Google Play</a><a href="/Darshan-Patoliya-CV.pdf" target="_blank" rel="noopener">CV</a></p>
+  </div>
+  <div class="orbit" id="orbit"><canvas aria-hidden="true"></canvas><img class="me" src="/img/darshan-cutout.webp" width="820" height="950" alt="Darshan Patoliya in a black jacket and sunglasses" loading="lazy"><canvas aria-hidden="true" class="front"></canvas><img class="moon" src="/img/cinecam-icon.webp" width="72" height="72" alt="" loading="lazy"><img class="moon" src="/img/phonelab-icon.webp" width="72" height="72" alt="" loading="lazy"><img class="moon" src="/img/hisab-icon.webp" width="72" height="72" alt="" loading="lazy"><img class="moon" src="/img/skystack-icon.webp" width="72" height="72" alt="" loading="lazy"><img class="moon" src="/img/kisanmate-icon.webp" width="72" height="72" alt="" loading="lazy"></div>
+</section>
+</main>
+
+<footer><p>Darshan Patoliya, Ahmedabad, India</p><p><a href="#main">Back to top</a></p></footer>
+<script src="/app.js"></script>
+</body>
+</html>
